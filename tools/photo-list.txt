@@ -1,0 +1,51 @@
+# One scene per line:  slug: what to search Pexels for
+#
+# The slug becomes the filename (pics/cs-<slug>.jpg) and is what you quote
+# when asking for the role cards. Keep slugs short and lowercase.
+#
+# What makes a scene work: one person doing one thing, the object nameable,
+# and the place readable in the background. If you can't finish the sentence
+# "someone is doing something with something, somewhere" from the photo alone,
+# change the search words.
+
+# --- kitchen and dining ---
+cereal: child eating cereal breakfast
+milk: child drinking glass of milk
+dinner: family eating dinner at table
+dishes: child washing dishes sink
+baking: child baking cookies kitchen
+
+# --- bedroom, bathroom, lounge ---
+teeth: child brushing teeth bathroom
+dressing: child getting dressed bedroom
+bed: child making bed
+telly: children watching television lounge
+bedbook: child reading book in bed
+
+# --- backyard and garden ---
+watering: child watering plants garden
+digging: child digging soil garden
+picking: child picking tomatoes vegetable garden
+chooks: boy feeding chickens backyard
+washingline: child hanging washing on line
+
+# --- classroom and school ---
+writing: child writing at school desk
+handsup: children raising hands classroom
+cutting: child cutting paper scissors craft
+gluing: child using glue stick craft
+lineup: children lining up school
+
+# --- out and about ---
+trolley: child pushing shopping trolley supermarket
+busstop: child waiting at bus stop
+dogwalk: family walking dog on footpath
+ducks: child feeding ducks at pond
+icecream: child buying ice cream
+
+# --- sport and active ---
+scooter: child riding scooter
+climbing: child climbing playground equipment
+throwing: child throwing ball park
+skipping: child skipping rope
+swimming: child swimming in pool

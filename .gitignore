@@ -1,10 +1,39 @@
-# Photographs from a purchased pack (Speechy Musings), licensed to the clinic only.
-# The app looks for them here; they are deliberately not published.
-pics/*
+# Photographs from a purchased pack (Speechy Musings) are licensed to the
+# clinic only and must not be published. They are excluded by name.
+pics/asleep.jpg
+pics/bedtime.jpg
+pics/biggame.jpg
+pics/biketrack.jpg
+pics/boardgame.jpg
+pics/bubbles.jpg
+pics/candles.jpg
+pics/cs-bread.jpg
+pics/cs-carwash.jpg
+pics/cs-kite.jpg
+pics/cs-painting.jpg
+pics/cs-reading.jpg
+pics/cs-recycling.jpg
+pics/cs-schoolbus.jpg
+pics/cs-soccer.jpg
+pics/cs-swim.jpg
+pics/cs-toycar.jpg
+pics/dogwalk.jpg
+pics/donut.jpg
+pics/drill.jpg
+pics/handsup.jpg
+pics/homefromschool.jpg
+pics/learning.jpg
+pics/map.jpg
+pics/moving.jpg
+pics/piggybank.jpg
+pics/pinata.jpg
+pics/sand.jpg
+pics/shopping.jpg
+pics/sickday.jpg
+pics/storytime.jpg
+pics/test.jpg
+pics/trophy.jpg
+pics/trumpet.jpg
 
-# Pexels photographs are redistributable, so these are tracked by exception.
-# See PHOTOS.md.
-!pics/cs-dishes.jpg
-!pics/cs-dinner.jpg
-!pics/cs-milk.jpg
-!pics/cs-cereal.jpg
+# Anything the fetch script brings down from Pexels is redistributable
+# (see PHOTOS.md) and is tracked.
