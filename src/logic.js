@@ -165,7 +165,7 @@ const howStr=(st,a)=>st.kind==="pic"?"picture":st.kind==="pick"?"picture, picked
 function summary(c,dateIso){
   const atts=c.attempts.filter(a=>a.date===dateIso&&Object.keys(a.scores).length);
   if(!atts.length)return "";
-  let lines=["Inferencing (Clue Detectives), "+ausDate(dateIso)];
+  let lines=["Inferencing (Clue Detective), "+ausDate(dateIso)];
   const all={lit:[0,0],inf:[0,0],why:[0,0],by:{},bl:{},help:0,n:0};
   atts.forEach(a=>{const st=storyById(a.storyId);const t=tallyAtt(a);
     let one="\u2022 "+st.title+" ("+howStr(st,a)+"): right there "+fr(t.lit)+", inferences "+fr(t.inf)+(t.why[1]?", reasons "+fr(t.why):"");

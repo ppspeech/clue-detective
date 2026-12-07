@@ -1,4 +1,4 @@
-# Clue Detectives
+# Clue Detective
 
 Inferencing and sentence building for speech therapy sessions, built for my own caseload.
 

@@ -1,10 +1,10 @@
-# Clue Detectives: handover
+# Clue Detective: handover
 
 Written 22 Nov 2026 for whichever model picks this up next. Read this first, then the source files listed under "Where everything lives".
 
 ## What it is
 
-Clue Detectives is Pei-Pei's in-session inferencing app. She is a speech pathologist in Brisbane who uses it one to one with children, on a laptop or iPad the child can also see. It is a private claude.ai artifact with per-child data saving.
+Clue Detective is Pei-Pei's in-session inferencing app. She is a speech pathologist in Brisbane who uses it one to one with children, on a laptop or iPad the child can also see. It is a private claude.ai artifact with per-child data saving.
 
 - Artifact slug: `b3826798-1dda-480b-98c0-b38f2c57d7d7`
 - URL: https://claude.ai/artifact/PAfPmMJ2nBBoampMviVV6v
@@ -231,6 +231,6 @@ For low-verbal autistic children: once the child picks the right card, the sente
 - **Drawn pictures**: she wants a drawn picture set as well as photos. One sample scene exists (rainy day, in the old "DTTC + Inferencing mockups" canvas, slug `31baeb43-…`). She has not confirmed the style.
 - **More photos**: 76 left in the pack.
 - **Stop-and-ask mode** for Stories (questions pinned to sentences), offered but not asked for.
-- **Clinic Tools portal**: add a link to Clue Detectives (portal slug `c6c38b4d-…`).
+- **Clinic Tools portal**: add a link to Clue Detective (portal slug `c6c38b4d-…`).
 - **Question-source chart** in Progress for Texts: tagged, not charted.
 - **Mind Your Language** is her separate assessment and planning app; agreed to keep the two apart, possibly with a link from a goal.

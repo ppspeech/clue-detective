@@ -24,7 +24,7 @@ function render(){
   const group=(lab,list)=>`<span class="shelflab">${esc(lab)}</span>${list.map(item).join("")}`;
   let h=`<aside class="rail"><span class="mark" aria-hidden="true">${IC.mark}</span>
   <ul aria-label="View">${[["session","Session",IC.play],["progress","Progress",IC.chart]].map(([v,l,icn])=>`<li><button class="ico" data-a="view" data-v="${v}" aria-pressed="${S.view===v}" title="${l}"><span class="visually-hidden">${l}</span>${icn}</button></li>`).join("")}</ul></aside>
-  <main class="main"><header class="topbar"><h1>Clue Detectives</h1>
+  <main class="main"><header class="topbar"><h1>Clue Detective</h1>
   ${c&&S.view==="session"?`<div class="lvl" role="group" aria-label="Level">${[["pic","Pictures"],["pick","Pick from 3"],["story","Stories"],["text","Texts"],["cs","Sentences"],["pass","Passages"]].map(([v,l])=>`<button data-a="level" data-v="${v}" aria-pressed="${S.level===v}">${l}</button>`).join("")}</div>`:""}
   <span class="sp"></span>
   <label for="who" class="visually-hidden">Child</label>
@@ -415,7 +415,7 @@ function homeView(c){
   const st=storyById(S.storyId);const k=st.kind;
   const body=k==="pick"?pickStage(c,true):k==="cs"?csLevel(c,true):k==="pass"?passStage(c,true):homeStory(c,st);
   return `<div class="home">
-  <header class="hometop"><h1>Clue Detectives</h1><span class="tag">Home practice</span><span class="sp"></span>
+  <header class="hometop"><h1>Clue Detective</h1><span class="tag">Home practice</span><span class="sp"></span>
   ${S.hlock?"":`<button class="btn quiet small" data-a="homeoff">Back to my view</button>`}</header>
   <div class="lvl homelvl" role="group" aria-label="Activity">${[["pic","Pictures"],["pick","Pick from 3"],["cs","Sentences"],["story","Stories"],["text","Texts"],["pass","Passages"]].map(([v,l])=>`<button data-a="level" data-v="${v}" aria-pressed="${S.level===v}">${l}</button>`).join("")}</div>
   <div class="shelf" role="group" aria-label="Choose one">${homeShelf()}</div>

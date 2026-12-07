@@ -6,7 +6,7 @@ html=f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clue Detectives</title>
+<title>Clue Detective</title>
 <meta name="description" content="Inferencing practice with short stories: read a story aloud, ask the questions, score each answer.">
 <style>
 {css}
