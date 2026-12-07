@@ -36,7 +36,7 @@ function render(){
     h+=`<div class="shelf" role="group" aria-label="Choose one">`;
     if(S.level==="pic")h+=PICS.map(item).join("");
     else if(S.level==="pick")h+=PICKS.map(item).join("");
-    else if(S.level==="cs")h+=CSPIX.map(item).join("");
+    else if(S.level==="cs")h+=CSBANDS.map(([b,lab])=>{const l=CSPIX.filter(p=>p.band===b);return l.length?group(lab,l):""}).join("");
     else if(S.level==="pass")h+=[[2,"Grade 2"],[3,"Grade 3"],[4,"Grade 4"]].map(([l,lab])=>group(lab,PASSAGES.filter(s=>s.lvl===l))).join("");
     else if(S.level==="text")h+=[["Story","Stories"],["Information","Information"]].map(([g,lab])=>group(lab,TEXTS.filter(s=>s.genre===g))).join("");
     else h+=[[1,"Shorter"],[2,"Longer"]].map(([l,lab])=>group(lab,STORIES.filter(s=>s.lvl===l))).join("");
@@ -388,7 +388,7 @@ const homeItem=s=>`<button class="chip" data-a="story" data-v="${s.id}" aria-pre
 function homeShelf(){
   if(S.level==="pic")return PICS.map(homeItem).join("");
   if(S.level==="pick")return PICKS.map(homeItem).join("");
-  if(S.level==="cs")return CSPIX.map(homeItem).join("");
+  if(S.level==="cs")return CSBANDS.map(([b,lab])=>{const l=CSPIX.filter(p=>p.band===b);return l.length?`<span class="shelflab">${esc(lab)}</span>`+l.map(homeItem).join(""):""}).join("");
   if(S.level==="pass")return PASSAGES.map(homeItem).join("");
   if(S.level==="text")return TEXTS.map(homeItem).join("");
   return STORIES.map(homeItem).join("");
