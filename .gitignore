@@ -1,3 +1,10 @@
 # Photographs from a purchased pack (Speechy Musings), licensed to the clinic only.
 # The app looks for them here; they are deliberately not published.
-pics/
+pics/*
+
+# Pexels photographs are redistributable, so these are tracked by exception.
+# See PHOTOS.md.
+!pics/cs-dishes.jpg
+!pics/cs-dinner.jpg
+!pics/cs-milk.jpg
+!pics/cs-cereal.jpg
