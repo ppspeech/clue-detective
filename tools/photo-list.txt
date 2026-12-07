@@ -1,51 +1,61 @@
-# One scene per line:  slug: what to search Pexels for
+# One photo per line:  filename-without-.jpg : what to search Pexels for
 #
-# The slug becomes the filename (pics/cs-<slug>.jpg) and is what you quote
-# when asking for the role cards. Keep slugs short and lowercase.
+# The slug on the left is exactly the file the app looks for, so changing a
+# search term here replaces that scene's picture. Run --missing to check the
+# list still covers everything the app asks for.
 #
-# What makes a scene work: one person doing one thing, the object nameable,
-# and the place readable in the background. If you can't finish the sentence
-# "someone is doing something with something, somewhere" from the photo alone,
-# change the search words.
+# What makes a photo work: one person doing one thing, the object nameable,
+# the place readable in the background. If you can't finish "someone is doing
+# something with something, somewhere" from the photo alone, change the words.
 
-# --- kitchen and dining ---
-cereal: child eating cereal breakfast
-milk: child drinking glass of milk
-dinner: family eating dinner at table
-dishes: child washing dishes sink
-baking: child baking cookies kitchen
+# ============================================================
+# Sentences level (colourful semantics)
+# The role cards describe the picture, so a new photo needs its
+# seven roles rewritten. Send me the file and I'll do it.
+# ============================================================
+cs-cereal: child eating cereal breakfast
+cs-milk: child drinking glass of milk
+cs-dinner: family eating dinner at table
+cs-dishes: child washing dishes sink
+cs-bread: child kneading dough in kitchen
+cs-carwash: children washing car driveway
+cs-kite: child flying kite in park
+cs-painting: child painting flower pot
+cs-reading: parent reading book to child in bed
+cs-recycling: child sorting recycling bin
+cs-schoolbus: children walking to school bus
+cs-soccer: girl kicking soccer ball on field
+cs-swim: child swimming lesson pool
+cs-toycar: child building toy car with blocks
 
-# --- bedroom, bathroom, lounge ---
-teeth: child brushing teeth bathroom
-dressing: child getting dressed bedroom
-bed: child making bed
-telly: children watching television lounge
-bedbook: child reading book in bed
-
-# --- backyard and garden ---
-watering: child watering plants garden
-digging: child digging soil garden
-picking: child picking tomatoes vegetable garden
-chooks: boy feeding chickens backyard
-washingline: child hanging washing on line
-
-# --- classroom and school ---
-writing: child writing at school desk
-handsup: children raising hands classroom
-cutting: child cutting paper scissors craft
-gluing: child using glue stick craft
-lineup: children lining up school
-
-# --- out and about ---
-trolley: child pushing shopping trolley supermarket
-busstop: child waiting at bus stop
-dogwalk: family walking dog on footpath
-ducks: child feeding ducks at pond
-icecream: child buying ice cream
-
-# --- sport and active ---
-scooter: child riding scooter
-climbing: child climbing playground equipment
-throwing: child throwing ball park
-skipping: child skipping rope
-swimming: child swimming in pool
+# ============================================================
+# Pictures level (inference from a single photo)
+# These are the fussy ones. Each photo's questions hang on small
+# details - hands over ears, a cloth on a forehead - so whatever
+# Pexels returns, the four clue lines and the questions have to be
+# rewritten to match it. Fetch first, then send me the folder.
+# ============================================================
+trumpet: child playing trumpet adults covering ears
+piggybank: boy putting coin in piggy bank
+biketrack: cyclist fallen off bike on path
+bedtime: parent tucking girl into bed with teddy
+sand: boy buried in sand at beach
+biggame: family cheering on couch watching sport
+test: student head in hands exam classroom
+candles: boys looking at lit birthday cake candles
+sickday: person sick in bed with tissues
+trophy: sports team holding trophy up high
+moving: family carrying moving boxes to van
+learning: father teaching girl to ride bike
+boardgame: grandmother and girl playing board game
+dogwalk: girl walking fluffy dog on lead
+pinata: blindfolded child hitting pinata
+handsup: children raising hands at school desks
+bubbles: children blowing bubbles wearing sunglasses
+donut: dog balancing treat on its head
+shopping: girl pointing man kneeling shopping bags
+storytime: woman and child reading book on bed
+map: couple holding map looking into distance
+homefromschool: boy running inside wearing backpack
+drill: older man teaching boy to use drill workshop
+asleep: girl asleep on books in classroom

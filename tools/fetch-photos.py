@@ -8,8 +8,8 @@ Needs nothing installed: plain Python 3, which macOS already has.
     python3 tools/fetch-photos.py --redo milk   # not happy with one? next candidate
     python3 tools/fetch-photos.py --list    # what have I got
 
-Photos land in pics/ as cs-<slug>.jpg. The app crops them to 3:2 itself,
-so there is no resizing to do here.
+Photos land in pics/<slug>.jpg, where the slug is exactly the filename the
+app asks for. The app crops them to 3:2 itself, so nothing is resized here.
 """
 import argparse, json, os, pathlib, sys, urllib.parse, urllib.request
 
@@ -95,14 +95,31 @@ def main():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--redo", metavar="SLUG", help="replace one photo with the next candidate")
     ap.add_argument("--list", action="store_true", help="show what is already downloaded")
+    ap.add_argument("--missing", action="store_true",
+                    help="photos the app asks for that this list does not cover")
     args = ap.parse_args()
 
     scenes = read_list()
     state = load(STATE, {})
 
+    if args.missing:
+        import re
+        want = set()
+        for f in sorted((ROOT / "src").glob("*.js")):
+            want |= set(re.findall(r"pics/([\w-]+)\.jpg", f.read_text(encoding="utf-8")))
+        listed = {s for s, _ in scenes}
+        for slug in sorted(want - listed):
+            print(f"not in photo-list.txt: {slug}")
+        for slug in sorted(listed - want):
+            print(f"listed but unused by the app: {slug}")
+        here = {p.stem for p in PICS.glob("*.jpg")} if PICS.exists() else set()
+        print(f"\n{len(want)} wanted by the app, {len(want & here)} present, "
+              f"{len(want - here)} still to fetch.")
+        return
+
     if args.list:
         for slug, query in scenes:
-            f = PICS / f"cs-{slug}.jpg"
+            f = PICS / f"{slug}.jpg"
             who = state.get(slug, {}).get("photographer", "")
             mark = "yes" if f.exists() else " - "
             print(f"{mark}  {slug:<14} {query:<34} {who}")
@@ -122,7 +139,7 @@ def main():
         todo, skip = match, 0
         skip = state.get(args.redo, {}).get("rank", 0) + 1
     else:
-        todo = [(s, q) for s, q in scenes if not (PICS / f"cs-{s}.jpg").exists()]
+        todo = [(s, q) for s, q in scenes if not (PICS / f"{s}.jpg").exists()]
         skip = 0
         if not todo:
             print("Everything in photo-list.txt is already downloaded. "
@@ -138,7 +155,7 @@ def main():
             failed += 1
             continue
         photo = photos[skip]
-        dest = PICS / f"cs-{slug}.jpg"
+        dest = PICS / f"{slug}.jpg"
         try:
             ok = download(photo, dest)
         except Exception as e:  # noqa: BLE001 - one bad photo shouldn't stop the run
@@ -163,4 +180,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except BrokenPipeError:   # piping into head/less closes the pipe early
+        os._exit(0)
+    except KeyboardInterrupt:
+        print("\nstopped; what was already downloaded is kept")
+        sys.exit(130)

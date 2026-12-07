@@ -1,6 +1,26 @@
 {
- "cereal": {"photographer": "Tima Miroshnichenko", "url": "https://www.pexels.com/photo/5951857/", "query": "child eating cereal breakfast", "rank": 0},
- "dinner": {"photographer": "Kampus Production", "url": "https://www.pexels.com/photo/8507673/", "query": "family eating dinner at table", "rank": 0},
- "dishes": {"photographer": "Gustavo Fring", "url": "https://www.pexels.com/photo/3867609/", "query": "child washing dishes sink", "rank": 0},
- "milk": {"photographer": "Alex Green", "url": "https://www.pexels.com/photo/5692269/", "query": "child drinking glass of milk", "rank": 0}
+ "cs-cereal": {
+  "photographer": "Tima Miroshnichenko",
+  "query": "child eating cereal breakfast",
+  "rank": 0,
+  "url": "https://www.pexels.com/photo/5951857/"
+ },
+ "cs-dinner": {
+  "photographer": "Kampus Production",
+  "query": "family eating dinner at table",
+  "rank": 0,
+  "url": "https://www.pexels.com/photo/8507673/"
+ },
+ "cs-dishes": {
+  "photographer": "Gustavo Fring",
+  "query": "child washing dishes sink",
+  "rank": 0,
+  "url": "https://www.pexels.com/photo/3867609/"
+ },
+ "cs-milk": {
+  "photographer": "Alex Green",
+  "query": "child drinking glass of milk",
+  "rank": 0,
+  "url": "https://www.pexels.com/photo/5692269/"
+ }
 }
