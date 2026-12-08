@@ -37,6 +37,7 @@ const PICKS=[
  PK("trumpet","The trumpet",[["feel","How do the grown-ups feel?",[O("happy"),O("cross"),O("sleepy")],1],["where",WHERE,[O("home","at home"),O("school"),O("beach","the beach")],0]]),
  PK("test","The test",[["feel","How does she feel?",[O("worried"),O("happy"),O("excited")],0],["where",WHERE,[O("home","at home"),O("beach","the beach"),O("school")],2]]),
  PK("biketrack","The bike track",[["feel","How does the person on the ground feel?",[O("happy"),O("sleepy"),O("hurt")],2],["where",WHERE,[O("shops","the shops"),O("bush","the bush"),O("beach","the beach")],1]]),
+ PK("trophy","The trophy",[["feel",FEEL,[O("sad"),O("excited"),O("scared")],1],["where",WHERE,[O("field","a sports field"),O("home","at home"),O("shops","the shops")],0]]),
  PK("moving","Moving day",[["feel","How does the boy feel?",[O("excited"),O("cross"),O("sad")],0]]),
  PK("learning","Learning to ride",[["feel","How does she feel?",[O("scared"),O("sad"),O("happy")],2],["where",WHERE,[O("school"),O("park","the park"),O("shops","the shops")],1]]),
  PK("boardgame","The board game",[["feel","How does the woman feel?",[O("happy"),O("cross"),O("sad")],0]]),

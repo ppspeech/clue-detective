@@ -65,6 +65,9 @@ const SB={
   sq("The woman","feels","happy","because",[["game","she is playing a game"],["bed","she wants to sleep"],["hurt","she hurt her hand"]],0)],
  "k-dogwalk":[
   sq("The girl","feels","happy","because",[["ball","she lost her ball"],["dog","she is walking her dog"],["tissue","she is sick"]],1)],
+ "k-trophy":[
+  sq("They","feel","excited","because",[["tissue","they are sick"],["trophy","they won the trophy"],["bed","they are sleepy"]],1),
+  sq("They","are","at a sports field","I know because I can see",[["bush","grass and a goal"],["couch","a couch"],["desk","school desks"]],0)],
  "k-handsup":[
   sq("They","feel","excited","because",[["tissue","they are sick"],["bed","they are tired"],["handup","they know the answer"]],2),
   sq("They","are","at school","I know because I can see",[["desk","desks and pencil cases"],["beach","sand and water"],["couch","a couch"]],0)],

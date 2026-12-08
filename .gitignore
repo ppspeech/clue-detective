@@ -1,30 +1,11 @@
 # Photographs from a purchased pack (Speechy Musings) are licensed to the
-# clinic only and must not be published. They are excluded by name.
-pics/asleep.jpg
-pics/bedtime.jpg
-pics/biggame.jpg
-pics/biketrack.jpg
-pics/boardgame.jpg
-pics/bubbles.jpg
-pics/candles.jpg
-pics/cs-toycar.jpg
-pics/dogwalk.jpg
-pics/donut.jpg
-pics/drill.jpg
-pics/handsup.jpg
-pics/homefromschool.jpg
-pics/learning.jpg
-pics/map.jpg
-pics/moving.jpg
-pics/piggybank.jpg
-pics/pinata.jpg
-pics/sand.jpg
-pics/shopping.jpg
-pics/sickday.jpg
-pics/storytime.jpg
-pics/test.jpg
-pics/trophy.jpg
+# clinic only and must not be published. Five scenes still use one; the app
+# shows a broken image for those until a replacement is fetched.
 pics/trumpet.jpg
+pics/biketrack.jpg
+pics/biggame.jpg
+pics/shopping.jpg
+pics/cs-toycar.jpg
 
-# Anything the fetch script brings down from Pexels is redistributable
-# (see PHOTOS.md) and is tracked.
+# Everything else under pics/ came from Pexels and is redistributable.
+# See PHOTOS.md.

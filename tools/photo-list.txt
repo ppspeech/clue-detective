@@ -59,3 +59,5 @@ map: couple holding map looking into distance
 homefromschool: boy running inside wearing backpack
 drill: older man teaching boy to use drill workshop
 asleep: girl asleep on books in classroom
+shopwindow: girl with dog outside shop window
+trophy: womens football team holding trophy
