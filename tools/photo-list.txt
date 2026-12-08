@@ -18,7 +18,7 @@ cs-milk: child drinking glass of milk
 cs-dinner: family eating dinner at table
 cs-dishes: child washing dishes sink
 cs-bread: child kneading dough in kitchen
-cs-carwash: children washing car driveway
+cs-carwash: children washing bike driveway
 cs-kite: child flying kite in park
 cs-painting: child painting flower pot
 cs-reading: parent reading book to child in bed
@@ -26,6 +26,8 @@ cs-recycling: child sorting recycling bin
 cs-schoolbus: children walking to school bus
 cs-soccer: girl kicking soccer ball on field
 cs-swim: child swimming lesson pool
+cs-dough: child rolling dough kitchen
+cs-match: women soccer match
 cs-toycar: child building toy car with blocks
 
 # ============================================================

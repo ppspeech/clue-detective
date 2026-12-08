@@ -1,4 +1,16 @@
 {
+ "cs-bread": {
+  "photographer": "silverkblack",
+  "query": "child kneading dough in kitchen",
+  "rank": 0,
+  "url": ""
+ },
+ "cs-carwash": {
+  "photographer": "Helen",
+  "query": "children washing bike driveway",
+  "rank": 0,
+  "url": ""
+ },
  "cs-cereal": {
   "photographer": "Tima Miroshnichenko",
   "query": "child eating cereal breakfast",
@@ -17,10 +29,64 @@
   "rank": 0,
   "url": "https://www.pexels.com/photo/3867609/"
  },
+ "cs-dough": {
+  "photographer": "Meruyert Gonullu",
+  "query": "child rolling dough kitchen",
+  "rank": 0,
+  "url": ""
+ },
+ "cs-kite": {
+  "photographer": "Anastasia Shuraeva",
+  "query": "child flying kite in park",
+  "rank": 0,
+  "url": ""
+ },
+ "cs-match": {
+  "photographer": "Franco Monsalvo",
+  "query": "women soccer match",
+  "rank": 0,
+  "url": ""
+ },
  "cs-milk": {
   "photographer": "Alex Green",
   "query": "child drinking glass of milk",
   "rank": 0,
   "url": "https://www.pexels.com/photo/5692269/"
+ },
+ "cs-painting": {
+  "photographer": "Gabby K",
+  "query": "child painting flower pot",
+  "rank": 0,
+  "url": ""
+ },
+ "cs-reading": {
+  "photographer": "Anna Shvets",
+  "query": "parent reading book to child in bed",
+  "rank": 0,
+  "url": ""
+ },
+ "cs-recycling": {
+  "photographer": "Anna Shvets",
+  "query": "child sorting recycling bin",
+  "rank": 0,
+  "url": ""
+ },
+ "cs-schoolbus": {
+  "photographer": "Quang Nguyen Vinh",
+  "query": "children boarding bus",
+  "rank": 0,
+  "url": ""
+ },
+ "cs-soccer": {
+  "photographer": "Laura Rincon",
+  "query": "girl kicking soccer ball on field",
+  "rank": 0,
+  "url": ""
+ },
+ "cs-swim": {
+  "photographer": "Tima Miroshnichenko",
+  "query": "child swimming lesson pool",
+  "rank": 0,
+  "url": ""
  }
 }
