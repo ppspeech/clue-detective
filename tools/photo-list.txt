@@ -46,12 +46,10 @@ biggame: family cheering on couch watching sport
 test: student head in hands exam classroom
 candles: boys looking at lit birthday cake candles
 sickday: person sick in bed with tissues
-trophy: sports team holding trophy up high
 moving: family carrying moving boxes to van
 learning: father teaching girl to ride bike
 boardgame: grandmother and girl playing board game
 dogwalk: girl walking fluffy dog on lead
-pinata: blindfolded child hitting pinata
 handsup: children raising hands at school desks
 bubbles: children blowing bubbles wearing sunglasses
 donut: dog balancing treat on its head

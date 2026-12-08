@@ -56,9 +56,6 @@ const SB={
  "k-biketrack":[
   sq("The rider","feels","hurt","because",[["cake","it is a party"],["bed","they are in bed"],["bike","the bike fell over"]],2),
   sq("They","are","in the bush","I know because I can see",[["bush","trees all around"],["desk","school desks"],["bag","shopping bags"]],0)],
- "k-trophy":[
-  sq("They","feel","excited","because",[["tissue","they are sick"],["trophy","they won the trophy"],["bed","they are sleepy"]],1),
-  sq("They","are","on a sports field","I know because I can see",[["field","a big grass field"],["couch","a lounge room"],["bed","a bed"]],0)],
  "k-moving":[
   sq("The boy","feels","excited","because",[["hurt","he hurt his leg"],["box","they are moving to a new house"],["tissue","he is sick"]],1)],
  "k-learning":[
@@ -68,16 +65,13 @@ const SB={
   sq("The woman","feels","happy","because",[["game","she is playing a game"],["bed","she wants to sleep"],["hurt","she hurt her hand"]],0)],
  "k-dogwalk":[
   sq("The girl","feels","happy","because",[["ball","she lost her ball"],["dog","she is walking her dog"],["tissue","she is sick"]],1)],
- "k-pinata":[
-  sq("The children","feel","excited","because",[["bed","they are going to bed"],["pinata","they are going to hit the pi\u00f1ata"],["tissue","they are sick"]],1),
-  sq("They","are","at the park","I know because I can see",[["bush","grass and trees"],["couch","a couch"],["desk","school desks"]],0)],
  "k-handsup":[
   sq("They","feel","excited","because",[["tissue","they are sick"],["bed","they are tired"],["handup","they know the answer"]],2),
   sq("They","are","at school","I know because I can see",[["desk","desks and pencil cases"],["beach","sand and water"],["couch","a couch"]],0)],
  "k-bubbles":[
   sq("They","feel","happy","because",[["bubble","they are blowing bubbles"],["hurt","they fell over"],["bed","they are in bed"]],0)],
  "k-donut":[
-  sq("The dog","wants","the donut","because",[["donut","the donut is right on his nose"],["ball","he has a ball to play with"],["bed","he is fast asleep"]],0)],
+  sq("The dog","wants","the doughnut","because",[["donut","the donut is right on his nose"],["ball","he has a ball to play with"],["bed","he is fast asleep"]],0)],
  "k-shopping":[
   sq("The girl","feels","excited","because",[["hurt","she hurt her knee"],["bed","she is sleepy"],["shops","she can see something she wants"]],2),
   sq("They","are","at the shops","I know because I can see",[["beach","sand and water"],["bag","lots of shopping bags"],["bed","a bed"]],1)],

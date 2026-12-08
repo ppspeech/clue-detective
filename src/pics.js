@@ -65,13 +65,6 @@ const PICS=[
  mk("why","What’s wrong?","What do you think is wrong with them?",[2,4],"Lots of tissues usually means a cold or the flu.",["A cold or the flu","They are sick","Off track"]),
  mk("you","How could you help?","What could someone do to help them?",[3],"Sick people need drinks, food and rest.",["Bring a drink or soup, and let them rest","Say get well","Off track"]),
  mk("next","Rest of the day?","What will they do for the rest of the day?",[0],"When you are sick, you stay in bed.",["Rest or sleep in bed","Stay there","Go to school or work"])]},
-{id:"p-trophy",kind:"pic",img:"pics/trophy.jpg",title:"The trophy",lines:["Players are holding a trophy up high","They are wearing team uniforms and helmets","They are standing close together","They are on a sports field"],qs:[
- mk("literal","Holding up what?","What are the players holding up?",[0],"It’s right there in the picture.",["A trophy","A cup or a prize","Off track"]),
- mk("why","What happened?","What do you think just happened?",[0],"Teams get a trophy when they win.",["They won the game or the final","They played a game","Off track"]),
- mk("feel","How do they feel?","How do the players feel?",[0,2],"Winning with your team makes you proud.",["Proud, excited or thrilled",P1,"Sad"],"they are holding the trophy up together"),
- mk("where","Where are they?","Where are they?",[1,3],"Teams in uniform play on a field.",["On a sports field","Outside","Off track"],"they are in uniforms on a field"),
- mk("say","What are they shouting?","What could they be shouting?",[0],"People shout when they win.",["“We did it!”, or “We won!”","“Yay”","Off track"]),
- mk("think","The other team?","How do you think the other team feels?",[0],"When one team wins, the other team loses.",["Disappointed or sad",P1,"Happy"],"they lost the game")]},
 {id:"p-moving",kind:"pic",img:"pics/moving.jpg",title:"Moving day",lines:["People are carrying big boxes","A van is open next to the house","A boy is running down the steps","A woman has her arms out to the boy","More boxes are on the ground"],qs:[
  mk("literal","Carrying what?","What are the grown-ups carrying?",[0],"It’s right there in the picture.",["Boxes","Things","Off track"]),
  mk("why","What’s happening?","What do you think is happening?",[0,1,4],"People pack things in boxes and a van when they move house.",["They are moving house","They are carrying boxes","Off track"]),
@@ -86,7 +79,6 @@ const PICS=[
  mk("feel","How does she feel?","How does the girl feel?",[3],"Doing something new by yourself makes you proud.",["Proud, excited or happy",P1,"Scared"],"she has a big smile"),
  mk("say","What could he say?","What could the man say?",[2,3],"Helpers cheer you on.",["“You’re doing it! Keep pedalling!”","“Good”","Off track"]),
  mk("next","If he lets go?","What might happen if he lets go?",[2],"New riders can wobble, or they can keep going.",["She might wobble or fall, or ride on her own","She keeps riding","Unrelated"],null,4)]}
-
 ,{id:"p-boardgame",kind:"pic",img:"pics/boardgame.jpg",title:"The board game",lines:["A girl and an older woman are at a table","A board game is between them","The woman is smiling","The girl is moving a piece"],qs:[
  mk("literal","What’s on the table?","What is on the table?",[1],"It’s right there in the picture.",["A board game","A game","Off track"]),
  mk("why","Who is she?","Who do you think the older woman is?",[0],"Grandparents often play games with their grandchildren.",["Her grandma or nan","A lady she knows","Off track"]),
@@ -101,13 +93,6 @@ const PICS=[
  mk("feel","How does she feel?","How does the girl feel?",[2],"People smile at pets they love.",["Happy",P1,"Scared"],"she is smiling at the dog"),
  mk("where","Where are they?","Where do you think they are?",[3],"Footpaths and houses are in a street where people live.",["In her street, near home","Outside","Off track"],"there are houses and a footpath"),
  mk("next","When they get home?","What will the dog need when they get home?",[1],"Walking makes dogs thirsty and tired.",["A drink of water, or a rest","Food","Unrelated"])]},
-{id:"p-pinata",kind:"pic",img:"pics/pinata.jpg",title:"The piñata",lines:["A piñata is hanging from a tree","A boy is wearing a blindfold","Children are standing back, watching","One child is by the tree, holding the rope"],qs:[
- mk("literal","What’s hanging up?","What is hanging from the tree?",[0],"It’s right there in the picture.",["A piñata","A toy, or a star","Off track"]),
- mk("why","Why the blindfold?","Why is the boy wearing a blindfold?",[1,0],"In the piñata game you try to hit it without seeing.",["It’s part of the game, so he can’t see it","To cover his eyes","Off track"]),
- mk("where","What kind of day?","What kind of day might it be?",[0,2],"Piñatas are for parties.",["A birthday or a party","A fun day","Off track"],"there is a piñata and lots of children"),
- mk("why","Why stand back?","Why are the other children standing back?",[2,1],"Someone swinging with a blindfold on could hit you.",["So they don’t get hit","To watch","Off track"]),
- mk("next","When it breaks?","What will happen when the piñata breaks?",[0],"Piñatas are full of lollies.",["Lollies fall out and everyone runs to grab them","It breaks","Unrelated"]),
- mk("think","What are they thinking?","What might the children watching be thinking?",[2],"When you wait for a turn, you hope it comes soon.",["“I hope it breaks!”, or “I want a turn”","“Wow”","Off track"])]},
 {id:"p-handsup",kind:"pic",img:"pics/handsup.jpg",title:"Hands up",lines:["Three children have a hand up","They are sitting at desks","They are looking to the front","Books and pencil cases are on the desks"],qs:[
  mk("literal","What are they doing?","What are the children doing with their hands?",[0],"It’s right there in the picture.",["Putting them up","Waving","Off track"]),
  mk("where","Where are they?","Where are they?",[1,3],"Desks, books and pencil cases are in a classroom.",["At school, in class","Inside","Off track"],"there are desks and school books"),
@@ -122,13 +107,13 @@ const PICS=[
  mk("why","What’s in the bottle?","What is in the little bottles?",[0],"Bubbles are made from soapy bubble mix.",["Bubble mix, or soapy water","Water","Off track"]),
  mk("next","What about the bubbles?","What will happen to the bubbles?",[2],"Bubbles float for a bit, then pop.",["They will float away and pop","They go up","Unrelated"]),
  mk("next","If it tips over?","What will happen if the bottle tips over?",[0],"If the mix spills, there is none left.",["The mix will spill and they can’t blow more","It spills","Unrelated"],null,4)]},
-{id:"p-donut",kind:"pic",img:"pics/donut.jpg",title:"The donut",lines:["A donut is balanced on a dog’s head","The dog is standing very still","The dog is looking straight ahead"],qs:[
- mk("literal","What’s on its head?","What is on the dog’s head?",[0],"It’s right there in the picture.",["A donut","Food","Off track"]),
- mk("why","How did it get there?","How did the donut get there?",[0],"Dogs can’t put things on their own heads.",["A person put it there","It fell","Off track"]),
- mk("why","Why so still?","Why is the dog standing so still?",[1],"If the dog moves, the donut will fall.",["So the donut doesn’t fall, or it was told to wait","It is being good","Off track"]),
- mk("think","What’s the dog thinking?","What might the dog be thinking?",[0,2],"Dogs love food and want to eat it.",["“I want to eat that donut!”","“Food”","Off track"]),
- mk("next","What next?","What will happen next?",[0,1],"A dog will grab food as soon as it can.",["The donut falls and the dog eats it","The dog moves","Unrelated"]),
- mk("you","Is it OK?","Should a dog eat a donut? Why?",[0],"Sweet food is not good for dogs.",["No, because sweet food is bad for dogs","No","Yes, because it’s yummy"])]},
+{id:"p-donut",kind:"pic",img:"pics/donut.jpg",title:"The doughnut",lines:["A doughnut is balanced on a dog’s head","The dog is standing very still","The dog is looking straight ahead"],qs:[
+ mk("literal","What’s on its head?","What is on the dog’s head?",[0],"It’s right there in the picture.",["A doughnut","Food","Off track"]),
+ mk("why","How did it get there?","How did the doughnut get there?",[0],"Dogs can’t put things on their own heads.",["A person put it there","It fell","Off track"]),
+ mk("why","Why so still?","Why is the dog standing so still?",[1],"If the dog moves, the doughnut will fall.",["So the doughnut doesn’t fall, or it was told to wait","It is being good","Off track"]),
+ mk("think","What’s the dog thinking?","What might the dog be thinking?",[0,2],"Dogs love food and want to eat it.",["“I want to eat that doughnut!”","“Food”","Off track"]),
+ mk("next","What next?","What will happen next?",[0,1],"A dog will grab food as soon as it can.",["The doughnut falls and the dog eats it","The dog moves","Unrelated"]),
+ mk("you","Is it OK?","Should a dog eat a doughnut? Why?",[0],"Sweet food is not good for dogs.",["No, because sweet food is bad for dogs","No","Yes, because it’s yummy"])]},
 {id:"p-shopping",kind:"pic",img:"pics/shopping.jpg",title:"At the shops",lines:["A girl is pointing at something","A man is kneeling next to her","They have lots of shopping bags","They are in a shopping centre","The girl is smiling"],qs:[
  mk("literal","What are they holding?","What are they holding?",[2],"It’s right there in the picture.",["Shopping bags","Bags","Off track"]),
  mk("where","Where are they?","Where are they?",[2,3],"Shops and shopping bags are at a shopping centre.",["At the shops, or a shopping centre","Inside","Off track"],"there are shops and shopping bags"),
