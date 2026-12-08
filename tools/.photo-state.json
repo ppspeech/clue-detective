@@ -11,6 +11,18 @@
   "rank": 0,
   "url": ""
  },
+ "biggame": {
+  "photographer": "Silverkblack",
+  "query": "",
+  "rank": 0,
+  "url": ""
+ },
+ "biketrack": {
+  "photographer": "RDNE Stock project",
+  "query": "",
+  "rank": 0,
+  "url": ""
+ },
  "boardgame": {
   "photographer": "Cristian Rojas",
   "query": "",
@@ -185,6 +197,12 @@
   "rank": 0,
   "url": ""
  },
+ "shopping": {
+  "photographer": "Gustavo Fring",
+  "query": "",
+  "rank": 0,
+  "url": ""
+ },
  "shopwindow": {
   "photographer": "Ninobur",
   "query": "",
@@ -211,6 +229,12 @@
  },
  "trophy": {
   "photographer": "Laura Rincon",
+  "query": "",
+  "rank": 0,
+  "url": ""
+ },
+ "trumpet": {
+  "photographer": "PNW Production",
   "query": "",
   "rank": 0,
   "url": ""

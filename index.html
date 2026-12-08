@@ -616,13 +616,13 @@ const STORIES = [{"id":"sandcastle","lvl":1,"title":"The sandcastle","lines":["L
 const P1="Close, or only partly right";
 const mk=(t,s,q,c,k,ex,r,b)=>{const o={t,s,q,c,k,ex,b:b||({literal:1,why:4,feel:3,next:3,where:4,think:3,word:3,say:3,you:4})[t]};if(r)o.r=r;return o};
 const PICS=[
-{id:"p-trumpet",kind:"pic",img:"pics/trumpet.jpg",title:"The trumpet",lines:["A child is playing a trumpet","Both grown-ups have their hands over their ears","Their eyes are squeezed shut","A chess game is on the table"],qs:[
- mk("literal","What is the child holding?","What is the child holding?",[0],"It’s right there in the picture.",["A trumpet","An instrument, or a horn","Off track"]),
- mk("feel","How do the grown-ups feel?","How do the grown-ups feel?",[1,2],"People cover their ears when a noise is too loud.",["Annoyed, or their ears hurt",P1,"Happy"],"they are covering their ears"),
- mk("why","Why cover their ears?","Why are the grown-ups covering their ears?",[0,1],"Trumpets are very loud up close.",["The trumpet is too loud","It’s noisy","Off track"]),
- mk("why","Before the trumpet?","What were the grown-ups doing before the trumpet started?",[3],"A chess board with the pieces out means a game is being played.",["Playing chess","Playing a game","Off track"]),
- mk("say","What could they say?","What could the grown-ups say?",[1],"When something is too loud, people ask for it to stop.",["“That’s too loud! Please play in another room”","“Stop”","Off track"]),
- mk("next","What next?","What do you think will happen next?",[0,1],"When people don’t like a noise, they try to stop it or move away.",["They ask the child to stop, or to play somewhere else","The child keeps playing","Unrelated"])]},
+{id:"p-trumpet",kind:"pic",img:"pics/trumpet.jpg",title:"The trumpet",lines:["One girl is playing a trumpet","It is pointed straight at the other girl","The other girl has a hand over her ear","Her face is screwed up"],qs:[
+ mk("literal","What is she playing?","What is the girl playing?",[0],"It’s right there in the picture.",["A trumpet","An instrument","Off track"]),
+ mk("feel","How does she feel?","How does the other girl feel?",[2,3],"A hand over the ear and a screwed up face tell you a lot.",["Annoyed, or her ears hurt",P1,"Happy"],"she has a hand over her ear"),
+ mk("why","Why cover her ear?","Why is she covering her ear?",[0,1,2],"A trumpet right next to you is very loud.",["The trumpet is too loud, and it’s aimed at her","It’s noisy","Off track"]),
+ mk("why","Why point it at her?","Why is the trumpet pointed straight at her?",[1,3],"Kids do things like this to get a reaction.",["To tease her, or make her jump","To play it","Off track"]),
+ mk("say","What could she say?","What could the girl with her hand up say?",[2,3],"When something is too loud, you ask for it to stop.",["“That’s too loud, point it somewhere else”","“Stop”","Off track"]),
+ mk("next","What next?","What do you think happens next?",[0,2],"When people don’t like a noise, they stop it or move away.",["She asks her to stop, or moves away","The playing carries on","Unrelated"])]},
 {id:"p-piggybank",kind:"pic",img:"pics/piggybank.jpg",title:"The piggy bank",lines:["A boy is putting a coin into a piggy bank","More coins are on the table","The piggy bank has a little gold crown","He is smiling as he does it"],qs:[
  mk("literal","What goes in?","What is the boy putting into the piggy bank?",[0],"It’s right there in the picture.",["A coin","Money","Off track"]),
  mk("feel","How does he feel?","How does the boy feel?",[3],"People smile when they are pleased with themselves.",["Happy or pleased",P1,"Sad"],"he is smiling"),
@@ -630,13 +630,13 @@ const PICS=[
  mk("why","Where from?","Where do you think he got the coins?",[1],"Kids get pocket money, or money for birthdays and jobs.",["Pocket money, a birthday, or doing jobs","From someone","Off track"]),
  mk("think","What’s he thinking?","What might he be thinking about?",[0,3],"When you save money you think about what you will buy.",["What he will buy with it","Money","Off track"]),
  mk("next","When it’s full?","What might he do when it is full?",[0,1],"When you have saved enough you count it and spend it.",["Count it, or buy what he is saving for","Get more money","Unrelated"])]},
-{id:"p-biketrack",kind:"pic",img:"pics/biketrack.jpg",title:"The bike track",lines:["A person and a bike are on the ground","The bike is lying on its side","A man has stopped and is looking back","They are on a track in the bush"],qs:[
- mk("literal","What’s on the ground?","What is lying on the ground?",[0,1],"It’s right there in the picture.",["A bike and a person","A bike","Off track"]),
- mk("why","What happened?","What do you think just happened?",[0,1],"When a bike is on its side with the rider next to it, they probably fell off.",["The rider fell off the bike","Someone is on the ground","Off track"]),
- mk("feel","How do they feel?","How does the person on the ground feel?",[0],"Falling off a bike can hurt and give you a fright.",["Hurt, sore or shocked",P1,"Happy"],"they fell off their bike"),
- mk("think","What’s he thinking?","What is the man thinking?",[2],"When you see someone fall, you wonder if they are OK.",["“Are they OK? I should help”","“Someone fell”","Off track"]),
- mk("say","What could he say?","What could the man say?",[2],"You check on someone who is hurt.",["“Are you all right? Do you need help?”","“Hello”","Off track"]),
- mk("next","What next?","What will the man do next?",[2],"People go back to help when someone falls.",["Go back and help them up","Keep riding","Unrelated"])]},
+{id:"p-biketrack",kind:"pic",img:"pics/biketrack.jpg",title:"The sore knee",lines:["A bike is lying on its side on the grass","A boy is sitting on the ground holding his knee","A woman is pressing a bandaid onto his knee","He is looking down at his knee"],qs:[
+ mk("literal","What is on the grass?","What is lying on the grass?",[0],"It’s right there in the picture.",["A bike","A bicycle","Off track"]),
+ mk("why","What happened?","What do you think happened just before this?",[0,1],"A dropped bike and a sore knee go together.",["He fell off his bike","He hurt himself","Off track"],"the bike is on its side and he is holding his knee"),
+ mk("literal","What goes on his knee?","What is the woman putting on his knee?",[2],"It’s right there in the picture.",["A bandaid","Something to cover it","Off track"]),
+ mk("why","Why a bandaid?","Why is she putting a bandaid on?",[1,2],"A bandaid covers a graze and keeps the dirt out.",["To cover the graze and keep it clean","To help him","Off track"]),
+ mk("feel","How does he feel?","How does the boy feel now?",[1,3],"A graze stings, but being looked after helps.",["Sore, but better now someone is helping",P1,"Nothing happened"]),
+ mk("next","What next?","What do you think he does next?",[0,2],"Once it is covered, you get back up.",["Gets up, and maybe gets back on the bike","Keeps sitting","Unrelated"])]},
 {id:"p-bedtime",kind:"pic",img:"pics/bedtime.jpg",title:"Bedtime",lines:["A girl is asleep with her eyes closed","She is cuddling a pink teddy","A grown-up is pulling the blanket over her","One soft lamp is the only light on"],qs:[
  mk("literal","What is she cuddling?","What is the girl cuddling?",[1],"It’s right there in the picture.",["A teddy","A soft toy","Off track"]),
  mk("where","What time of day?","What time of day is it?",[0,3],"A dark room with one soft lamp means night.",["Night time, or bedtime","Dark","The middle of the day"],"the room is dark and one lamp is on"),
@@ -651,13 +651,13 @@ const PICS=[
  mk("why","Why bury him?","Why are they burying him?",[1,2],"Families play games like this together at the beach.",["They are playing a game together","For fun","Off track"]),
  mk("think","Could he run?","Could the boy get up and run right now?",[0,1],"Sand is heavy once it covers you.",["No, the sand is holding him down","Not easily","Yes, easily"]),
  mk("next","What next?","What do you think happens next?",[0,1],"Buried people wriggle out, or get dug out.",["He wriggles out, or they dig him out","He stays there","Unrelated"])]},
-{id:"p-biggame",kind:"pic",img:"pics/biggame.jpg",title:"The big game",lines:["A family is on the couch","Their arms are up in the air","Their mouths are wide open","They are all looking the same way","Someone has a bowl of snacks"],qs:[
- mk("literal","Where are they sitting?","Where is the family sitting?",[0],"It’s right there in the picture.",["On the couch","In the lounge room","Off track"]),
- mk("why","Looking at what?","What do you think they are looking at?",[3,4],"Families sit on the couch with snacks to watch TV.",["The TV, a game or a show","Something","Off track"]),
- mk("why","What happened?","What do you think just happened?",[1,2],"People throw their arms up and cheer when their team scores.",["Their team scored or won","Something good","Off track"]),
- mk("feel","How do they feel?","How do they feel?",[1,2],"Cheering with your arms up shows you are excited.",["Excited or thrilled",P1,"Sad or angry"],"their arms are up and they are cheering"),
- mk("say","What are they shouting?","What could they be shouting?",[2],"People shout when their team scores.",["“Yes! Goal!”, or “We won!”","“Hey”","Off track"]),
- mk("next","What next?","What might they do next?",[1],"People hug or high five when something great happens.",["Hug, high five, or keep watching","Sit down","Unrelated"])]},
+{id:"p-biggame",kind:"pic",img:"pics/biggame.jpg",title:"The big game",lines:["Five people have their arms in the air","Their mouths are wide open","They are all looking the same way","Pizza and chips are on the table","A soccer ball is on the floor"],qs:[
+ mk("literal","What food is out?","What food is on the table?",[3],"It’s right there in the picture.",["Pizza and chips","Food","Off track"]),
+ mk("why","Looking at what?","What do you think they are all looking at?",[2,4],"Everyone facing one way, with a ball nearby, means a game on the telly.",["The TV, watching a game","Something","Off track"],"they are all facing the same way"),
+ mk("why","What just happened?","What do you think just happened?",[0,1],"People throw their arms up and shout when their team scores.",["Their team scored, or won","Something good","Off track"]),
+ mk("feel","How do they feel?","How do they feel?",[0,1],"Arms up and shouting is pure excitement.",["Excited, thrilled",P1,"Bored"]),
+ mk("think","Same team?","Are they all barracking for the same team?",[0,2],"They all reacted at the same moment, the same way.",["Yes, they cheered together",P1,"No, they support different teams"]),
+ mk("next","What next?","What happens after the cheering?",[0,3],"People sit back down and carry on watching.",["They sit down, keep watching and eat","They leave","Unrelated"])]},
 {id:"p-test",kind:"pic",img:"pics/test.jpg",title:"The test",lines:["A boy is filling in an answer sheet","He is holding a pencil","A girl beside him has her hand on her head","Every desk has papers on it"],qs:[
  mk("literal","What is he holding?","What is the boy holding?",[1],"It’s right there in the picture.",["A pencil","Something to write with","Off track"]),
  mk("where","What is happening?","What do you think they are all doing?",[0,3],"Everyone working alone with papers and pencils means a test.",["Doing a test","Writing","Off track"],"everyone has papers and is working on their own"),
@@ -728,13 +728,13 @@ const PICS=[
  mk("think","What does it want?","What does the dog want to do?",[2,3],"Dogs want to eat food they can smell.",["Eat it","Have the food","Go to sleep"]),
  mk("think","Waiting for what?","What do you think it is waiting for?",[1,3],"Dogs are taught to wait until they are told.",["To be told it can have it",P1,"Nothing"]),
  mk("next","What next?","What happens the moment it is allowed?",[2,3],"As soon as it can, the food is gone.",["It flicks the food up and eats it","It eats it","Unrelated"])]},
-{id:"p-shopping",kind:"pic",img:"pics/shopping.jpg",title:"At the shops",lines:["A girl is pointing at something","A man is kneeling next to her","They have lots of shopping bags","They are in a shopping centre","The girl is smiling"],qs:[
- mk("literal","What are they holding?","What are they holding?",[2],"It’s right there in the picture.",["Shopping bags","Bags","Off track"]),
- mk("where","Where are they?","Where are they?",[2,3],"Shops and shopping bags are at a shopping centre.",["At the shops, or a shopping centre","Inside","Off track"],"there are shops and shopping bags"),
- mk("why","What have they done?","What have they been doing?",[2],"Lots of full bags means you have bought lots of things.",["Shopping, they have bought lots","Walking","Off track"]),
- mk("think","What has she seen?","What do you think the girl has seen?",[0,4],"Children point and smile at things they want.",["Something she wants, like a toy shop or ice cream","Something","Off track"]),
- mk("say","What could she say?","What could the girl be saying?",[0],"When you see something you want, you ask for it.",["“Look! Can we go there?”","“Look”","Off track"]),
- mk("say","What could he say?","What could the man say back?",[2],"When you already have lots of bags, you might say no.",["“We’ve got enough”, or “OK, one more shop”","“Yes” or “No”","Off track"])]},
+{id:"p-shopping",kind:"pic",img:"pics/shopping.jpg",title:"At the shops",lines:["A girl is sitting inside the shopping trolley","She is pointing at the shelf","The trolley is already full","The woman is looking the way she is pointing"],qs:[
+ mk("literal","Where is she sitting?","Where is the girl sitting?",[0],"It’s right there in the picture.",["In the trolley","In the shopping trolley","Off track"]),
+ mk("why","Why pointing?","Why is the girl pointing at the shelf?",[1,3],"Kids point at the thing they want.",["She wants something off the shelf","To show her","Off track"]),
+ mk("think","What does she want?","What sort of thing might she be pointing at?",[1,2],"Kids point at the treats, not the vegetables.",["Something she likes, like a treat","Food","Off track"]),
+ mk("feel","How does the woman feel?","How might the woman feel about it?",[2,3],"A full trolley, and one more thing being asked for.",["Patient, or a bit over it",P1,"Delighted"]),
+ mk("think","Will she get it?","Do you think she will get it? Why?",[2,3],"You can’t tell for sure, so the reason is what counts.",["Either answer, as long as you say what in the picture tells you",P1,"No reason given"]),
+ mk("next","What next?","What happens next?",[1,3],"The grown-up looks, then says yes or no.",["The woman looks, then says yes or no","They keep shopping","Unrelated"])]},
 {id:"p-storytime",kind:"pic",img:"pics/storytime.jpg",title:"Story time",lines:["A woman and a little girl are looking at a book","They are lying on a bed","The book has a red car on the cover","The girl is holding her side of the book"],qs:[
  mk("literal","What are they looking at?","What are they looking at?",[0],"It’s right there in the picture.",["A book","A picture book","Off track"]),
  mk("why","Who reads it out?","Who do you think is reading the words out loud?",[0,3],"Grown-ups read the words while little kids look at the pictures.",["The woman",P1,"The girl"]),

@@ -41,8 +41,6 @@ picture it was written for:
 So the order is: fetch, look at what arrived, then rewrite the wording to
 match. The fetch is the automatable half.
 
-The remaining scenes in the app use photographs from a commercial pack that is
-licensed to the clinician, not to this repository. Those files are excluded by
-`.gitignore` and the app shows a broken image in their place. Supply your own
-photographs at the paths named in `src/cs.js`, `src/pics.js`, `src/stories.js`
-and `src/texts.js` to fill them in.
+Every photograph the app uses is now a Pexels one and is in this repository,
+so a fresh clone runs with all its pictures. Nothing from the purchased
+Speechy Musings pack remains here.
