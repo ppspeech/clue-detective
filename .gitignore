@@ -1,3 +1,7 @@
-# Every photograph under pics/ now comes from Pexels and is redistributable.
-# See PHOTOS.md for the licence and tools/photo-credits.tsv for photographers.
-# Nothing from the purchased Speechy Musings pack remains in this repository.
+# Every photograph the app uses now comes from Pexels and is tracked here.
+# These names belonged to the purchased Speechy Musings pack and are no
+# longer referenced by the app. They stay excluded so a stray copy in the
+# working directory can never be committed by accident.
+pics/pinata.jpg
+pics/asleep-pack.jpg
+pics/*-pack.jpg
