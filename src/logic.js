@@ -50,6 +50,9 @@ function pick(cid){S.cur=cid;S.confirm=null;resetStory();try{localStorage.setIte
 function resetStory(){S.pk={};S.rk={};S.sec=null;S.kstep=null;S.ans=false;S.mix={};S.mixOpts={};S.sort=null;S.find=null;S.gap=null;if(typeof lastSaid!=="undefined")lastSaid=null;S.q=0;S.found={};S.hl=false;S.hide=false;S.first=false;const a=todayAtt(false);if(a){(a.found||[]).forEach(i=>S.found[i]=true);S.q=firstUnasked(a)}}
 
 let OWNER=true;
+/* true when the page is served on its own (GitHub Pages, a local file),
+   with no artifact runtime behind it. Those visitors land in Home practice. */
+let STANDALONE=false;
 function homeKid(){return {id:"home",name:"",band:"6-8",blank:4,frame:3,sb:2,cs:["who","doing","what"],notes:"",attempts:[],created:Date.now()}}
 function homeStart(locked){S.mode=locked?"home":S.mode;S.hv=true;S.hlock=!!locked;
   if(!S.clients.home)S.clients.home=homeKid();
@@ -59,6 +62,7 @@ function homeEnd(){S.hv=false;if(S.wasCur&&S.clients[S.wasCur])S.cur=S.wasCur;S.
 async function boot(){
   let db=null,user=null;
   const timer=new Promise(r=>setTimeout(()=>r(null),10000));
+  STANDALONE=!(window.claude&&claude.use);
   if(window.claude&&claude.use){try{[db,user]=await Promise.race([Promise.all([claude.use("db"),claude.use("user")]),timer.then(()=>[null,null])])}catch(e){}}
   if(user){try{OWNER=await user.isOwner()}catch(e){OWNER=true}}
   if(user&&!OWNER){S.clients={};homeStart(true);return}
@@ -74,7 +78,7 @@ async function boot(){
       if(!S.cur||!S.clients[S.cur]){S.cur=(LASTC&&S.clients[LASTC])?LASTC:(Object.keys(S.clients)[0]||null);if(first)resetStory()}
       if(first||!isTyping())render();first=false;
     },()=>{clearTimeout(fail);demo()});
-  }else demo();
+  }else{demo();if(STANDALONE)homeStart(false)}
 }
 function demo(){S.mode="demo";const ex=exampleClient();S.clients={[ex.id]:ex};S.cur=ex.id;resetStory();render()}
 

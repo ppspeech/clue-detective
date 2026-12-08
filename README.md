@@ -42,3 +42,15 @@ Every story, text, passage, question, example answer and drawing here is origina
 The approaches behind it are other people's: colourful semantics is Alison Bryan's, the question levels are Blank's, the question sources are Kelso's, and the passage format follows the Spotlight on Reading Comprehension series (Bowers, Huisingh, Johnson, LoGiudice & Orman). No material from any of them is reproduced in this repository.
 
 The Onest typeface is embedded under the SIL Open Font License — see `OFL.txt`.
+
+## Two ways it runs
+
+Opened on its own, from GitHub Pages or straight off disk, the app starts in
+**Home practice**: one row of activities, one row of items, and the activity
+itself. No sidebar, no child picker, nothing to set up. A **Clinician view**
+button in the corner opens the full version with per-child records if you want
+it.
+
+Inside its claude.ai artifact it behaves as before: the clinician gets the full
+app, and anyone the link is shared with is held in Home practice with nothing
+saved.

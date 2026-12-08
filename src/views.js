@@ -92,7 +92,7 @@ function sessionView(c){
 let lastSaid=null,saidAt=0;
 const HV=()=>!!S.hv;
 const kidBtn=full=>HV()
-  ? (S.hlock?"":`<button class="btn quiet small" data-a="homeoff">My view</button>`)
+  ? (S.hlock?"":`<button class="btn quiet small" data-a="homeoff">${STANDALONE?"Clinician view":"My view"}</button>`)
   : `<button class="btn ${full?"":"quiet "}small" data-a="kid">${full?"My view":"Show to child"}</button>`;
 const dreamy=t=>{if(!t)return "";
   if(t!==lastSaid){lastSaid=t;saidAt=Date.now()}
@@ -416,7 +416,7 @@ function homeView(c){
   const body=k==="pick"?pickStage(c,true):k==="cs"?csLevel(c,true):k==="pass"?passStage(c,true):homeStory(c,st);
   return `<div class="home">
   <header class="hometop"><h1>Clue Detective</h1><span class="tag">Home practice</span><span class="sp"></span>
-  ${S.hlock?"":`<button class="btn quiet small" data-a="homeoff">Back to my view</button>`}</header>
+  ${S.hlock?"":`<button class="btn quiet small" data-a="homeoff">${STANDALONE?"Clinician view":"Back to my view"}</button>`}</header>
   <div class="lvl homelvl" role="group" aria-label="Activity">${[["pic","Pictures"],["pick","Pick from 3"],["cs","Sentences"],["story","Stories"],["text","Texts"],["pass","Passages"]].map(([v,l])=>`<button data-a="level" data-v="${v}" aria-pressed="${S.level===v}">${l}</button>`).join("")}</div>
   <div class="shelf" role="group" aria-label="Choose one">${homeShelf()}</div>
   ${body}
