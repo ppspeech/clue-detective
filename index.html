@@ -1959,7 +1959,7 @@ function sessionView(c){
 let lastSaid=null,saidAt=0;
 const HV=()=>!!S.hv;
 const kidBtn=full=>HV()
-  ? (S.hlock?"":`<button class="btn quiet small" data-a="homeoff">${STANDALONE?"Clinician view":"My view"}</button>`)
+  ? ((S.hlock||STANDALONE)?"":`<button class="btn quiet small" data-a="homeoff">My view</button>`)
   : `<button class="btn ${full?"":"quiet "}small" data-a="kid">${full?"My view":"Show to child"}</button>`;
 const dreamy=t=>{if(!t)return "";
   if(t!==lastSaid){lastSaid=t;saidAt=Date.now()}
