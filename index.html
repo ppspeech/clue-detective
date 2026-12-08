@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clue Detective</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M29.5 29.5 41.5 41' stroke='%23121212' stroke-width='8' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='19.4' cy='20.6' r='15' fill='%23f4cb45'/%3E%3Ccircle cx='20' cy='20' r='12' fill='%23abcbf3'/%3E%3Cellipse cx='20' cy='20' rx='7.2' ry='7.8' fill='%23fffefb'/%3E%3Ccircle cx='22.3' cy='21.7' r='3.4' fill='%23121212'/%3E%3C/svg%3E">
 <meta name="description" content="Inferencing practice with short stories: read a story aloud, ask the questions, score each answer.">
 <style>
 /* Hallmark · shape: app screen · genre: playful · theme: custom (by reference: the user's own picks, pastel blocks on off-white with a black rail) · redesign: full
@@ -498,6 +499,17 @@ button.seg:not([class*="r-"]):hover{background:var(--color-paper)}
 @media (max-width:36rem){.home{padding:var(--space-md)}.hpanel{flex-direction:column}}
 .wrap:has(>.home){display:block;padding:0;max-width:none}
 .home{grid-column:1/-1;border-radius:0}
+
+/* logo mark, and the way out of Home practice when the page runs on its own */
+.mark{width:30px;height:30px;flex:none;display:block}
+.hometop .mark{width:32px;height:32px}
+.cornerlink{position:fixed;right:var(--space-xs);bottom:var(--space-xs);z-index:3}
+.cornerlink button{border:0;background:transparent;color:var(--color-muted);font:inherit;
+  font-size:var(--text-xs);padding:var(--space-2xs) var(--space-xs);border-radius:var(--radius-pill);
+  opacity:.45;transition:opacity var(--dur-short) var(--ease-snap)}
+.cornerlink button:hover{opacity:1;background:var(--color-card)}
+.cornerlink button:focus-visible{opacity:1;background:var(--color-card);outline:2px solid var(--color-focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.cornerlink button{transition:none}}
 
 </style>
 <style>
@@ -1879,7 +1891,7 @@ function render(){
   const group=(lab,list)=>`<span class="shelflab">${esc(lab)}</span>${list.map(item).join("")}`;
   let h=`<aside class="rail"><span class="mark" aria-hidden="true">${IC.mark}</span>
   <ul aria-label="View">${[["session","Session",IC.play],["progress","Progress",IC.chart]].map(([v,l,icn])=>`<li><button class="ico" data-a="view" data-v="${v}" aria-pressed="${S.view===v}" title="${l}"><span class="visually-hidden">${l}</span>${icn}</button></li>`).join("")}</ul></aside>
-  <main class="main"><header class="topbar"><h1>Clue Detective</h1>
+  <main class="main"><header class="topbar"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M29.5 29.5 41.5 41" stroke="#121212" stroke-width="8" stroke-linecap="round" fill="none"/><circle cx="19.4" cy="20.6" r="15" fill="#f4cb45"/><circle cx="20" cy="20" r="12" fill="#abcbf3"/><ellipse cx="20" cy="20" rx="7.2" ry="7.8" fill="#fffefb"/><circle cx="22.3" cy="21.7" r="3.4" fill="#121212"/></svg><h1>Clue Detective</h1>
   ${c&&S.view==="session"?`<div class="lvl" role="group" aria-label="Level">${[["pic","Pictures"],["pick","Pick from 3"],["story","Stories"],["text","Texts"],["cs","Sentences"],["pass","Passages"]].map(([v,l])=>`<button data-a="level" data-v="${v}" aria-pressed="${S.level===v}">${l}</button>`).join("")}</div>`:""}
   <span class="sp"></span>
   <label for="who" class="visually-hidden">Child</label>
@@ -2270,12 +2282,13 @@ function homeView(c){
   const st=storyById(S.storyId);const k=st.kind;
   const body=k==="pick"?pickStage(c,true):k==="cs"?csLevel(c,true):k==="pass"?passStage(c,true):homeStory(c,st);
   return `<div class="home">
-  <header class="hometop"><h1>Clue Detective</h1><span class="tag">Home practice</span><span class="sp"></span>
-  ${S.hlock?"":`<button class="btn quiet small" data-a="homeoff">${STANDALONE?"Clinician view":"Back to my view"}</button>`}</header>
+  <header class="hometop"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M29.5 29.5 41.5 41" stroke="#121212" stroke-width="8" stroke-linecap="round" fill="none"/><circle cx="19.4" cy="20.6" r="15" fill="#f4cb45"/><circle cx="20" cy="20" r="12" fill="#abcbf3"/><ellipse cx="20" cy="20" rx="7.2" ry="7.8" fill="#fffefb"/><circle cx="22.3" cy="21.7" r="3.4" fill="#121212"/></svg><h1>Clue Detective</h1><span class="tag">Home practice</span><span class="sp"></span>
+  ${(S.hlock||STANDALONE)?"":`<button class="btn quiet small" data-a="homeoff">Back to my view</button>`}</header>
   <div class="lvl homelvl" role="group" aria-label="Activity">${[["pic","Pictures"],["pick","Pick from 3"],["cs","Sentences"],["story","Stories"],["text","Texts"],["pass","Passages"]].map(([v,l])=>`<button data-a="level" data-v="${v}" aria-pressed="${S.level===v}">${l}</button>`).join("")}</div>
   <div class="shelf" role="group" aria-label="Choose one">${homeShelf()}</div>
   ${body}
-  ${S.toast?`<div class="toast" role="status">${esc(S.toast)}</div>`:""}</div>`;
+  ${S.toast?`<div class="toast" role="status">${esc(S.toast)}</div>`:""}
+  ${(STANDALONE&&!S.hlock)?`<div class="cornerlink"><button data-a="homeoff">Clinician view</button></div>`:""}</div>`;
 }
 /* ---------- events ---------- */
 function advance(at,st){for(let k=1;k<=st.qs.length;k++){const j=(S.q+k)%st.qs.length;if(!isDone(at,st,j)){S.q=j;S.hl=false;return}}}
